@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Coronado & Pacific Beaches Home Inspection Panama | InterNACHI & Civil Engineers</title>
   <meta name="description" content="Independent bilingual pre-purchase property inspections in Coronado, Nueva Gorgona, Punta Barco, Buenaventura & Río Hato. Coastal salt corrosion, roof leaks, pool, septic & termite checks." />
+  <link rel="canonical" href="https://panamapropertyinspect.com/coronado.html" />
   <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
   {
@@ -58,7 +59,7 @@
 <body data-default-zone="coronado">
   <header>
     <div class="container nav-row">
-      <a class="brand" href="index.html">
+      <a class="brand" href="/">
         <span class="brand-badge">PI</span>
         <span data-en="Panama Inspect Network" data-es="Red de Inspección Panamá">Panama Inspect Network</span>
       </a>
@@ -114,7 +115,8 @@
           <h2 data-en="5-Question Inspection Diagnostic &amp; Estimate" data-es="Diagnóstico de Inspección en 5 Preguntas">5-Question Inspection Diagnostic &amp; Estimate</h2>
           <p class="sub" data-en="Instant 2026 price estimate + direct match with an available vetted inspector." data-es="Rango estimado 2026 al instante + conexión directa con un inspector verificado disponible.">Instant 2026 price estimate + direct match with an available vetted inspector.</p>
 
-          <form id="diagnosticForm">
+          <p id="quote-unavailable" role="status"><span lang="en">If the form does not load, enable JavaScript and reload this page. No request has been sent.</span><br><span lang="es">Si el formulario no carga, activa JavaScript y vuelve a cargar la página. No has enviado ninguna solicitud.</span></p>
+          <form hidden id="diagnosticForm">
             <div class="field">
               <label for="profile" data-en="1. Which best describes you?" data-es="1. ¿Cuál te describe mejor?">1. Which best describes you?</label>
               <select id="profile" required>
@@ -189,18 +191,18 @@
             <div class="two-col">
               <div class="field">
                 <label for="fullName" data-en="Your Name" data-es="Tu Nombre">Your Name</label>
-                <input id="fullName" type="text" required data-placeholder-en="e.g. Mark Reynolds" data-placeholder-es="Ej. Carlos Mendoza" placeholder="e.g. Mark Reynolds" />
+                <input id="fullName" disabled hidden type="text" required data-placeholder-en="e.g. Mark Reynolds" data-placeholder-es="Ej. Carlos Mendoza" placeholder="e.g. Mark Reynolds" />
               </div>
               <div class="field">
                 <label for="phone" data-en="WhatsApp / Phone" data-es="WhatsApp / Teléfono">WhatsApp / Phone</label>
-                <input id="phone" type="tel" required data-placeholder-en="+1 / +507..." data-placeholder-es="+507 6XXX-XXXX" placeholder="+1 / +507..." />
+                <input id="phone" disabled hidden type="tel" required data-placeholder-en="+1 / +507..." data-placeholder-es="+507 6XXX-XXXX" placeholder="+1 / +507..." />
               </div>
             </div>
 
             <div class="two-col">
               <div class="field">
                 <label for="email" data-en="Email" data-es="Correo Electrónico">Email</label>
-                <input id="email" type="email" required placeholder="you@email.com" />
+                <input id="email" disabled hidden type="email" required placeholder="you@email.com" />
               </div>
               <div class="field">
                 <label for="notes" data-en="Closing Date / Property Link (Optional)" data-es="Fecha de Cierre / Enlace (Opcional)">Closing Date / Property Link (Optional)</label>
@@ -330,6 +332,21 @@
   </footer>
 
   <script src="config.js"></script>
-  <script src="app.js"></script>
+  <script src="app.js?v=20261228r1"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const note = document.getElementById("quote-unavailable");
+      if (!note || note.hidden) return;
+      const cfg = window.LEADGEN_CONFIG;
+      const form = document.querySelector("form");
+      if (cfg && cfg.leadPrefix === "INSP" && /^[1-9][0-9]{7,14}$/.test(cfg.whatsappNumber) &&
+          ["es","en"].includes(cfg.defaultLang) && !cfg.webhookUrl && form && document.querySelector(".hero .quote-jump") &&
+          form.querySelector('button[type="submit"]')?.dataset.en === "Prepare WhatsApp message →" &&
+          form.querySelector("#ley81Consent")?.required && form.querySelector(".consent-row span")?.textContent.includes("WhatsApp")) {
+        form.hidden = false;
+        note.hidden = true;
+      }
+    });
+  </script>
 </body>
 </html>

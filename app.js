@@ -1,5 +1,6 @@
 (function () {
   const cfg = window.LEADGEN_CONFIG || {};
+  if (cfg.leadPrefix !== "INSP" || !/^[1-9][0-9]{7,14}$/.test(cfg.whatsappNumber) || !["es","en"].includes(cfg.defaultLang) || cfg.webhookUrl) return;
 
   const ZONE_DATA = {
     panama_city: {
@@ -314,5 +315,10 @@ a.quote-jump:hover {background:#d2e8ed}
     if (FIELDS.zone.includes(zone)) form.querySelector("#zone").value = zone;
     addUI();
     setLang(getLang());
+    const fallback = document.getElementById("quote-unavailable");
+    if (fallback && form) {
+      form.hidden = false;
+      fallback.hidden = true;
+    }
   });
 })();

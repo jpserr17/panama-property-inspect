@@ -19,7 +19,7 @@
 - Bilingual English/Spanish photo-documented reports delivered in 24–48 hours; supports remote Friendly Nations and Qualified Investor real-estate closings.
 
 ## Key Pages
-- Home & 5-Question Inspection Diagnostic: /index.html
+- Home & 5-Question Inspection Diagnostic: /
 - Panama City & New-Build Snagging: /panama-city.html
 - Coronado & Pacific Beaches Inspections: /coronado.html
 - Boquete & Chiriquí Home Inspections: /boquete.html
