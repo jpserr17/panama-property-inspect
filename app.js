@@ -4,39 +4,39 @@
 
   const ZONE_DATA = {
     panama_city: {
-      en: "Panama City (Condos, Houses & New-Build Snagging)",
-      es: "Ciudad de Panamá (Aptos, Casas y Entrega de Obra Nueva)",
+      en: "Panama City",
+      es: "Ciudad de Panamá",
       travelFee: 0,
-      risksEn: ["REP-2021 Structural & Slabs", "AC Condensation & Mold", "Plumbing Pressure", "Electrical Grounding"],
-      risksEs: ["Estructural REP-2021", "Condensación AC y Moho", "Presión de Plomería", "Puesta a Tierra Eléctrica"]
+      risksEn: ["Finishes", "Window seals", "Plumbing", "Electrical panel"],
+      risksEs: ["Acabados", "Sellos de ventanas", "Plomería", "Tablero eléctrico"]
     },
     coronado: {
       en: "Coronado, Gorgona & Pacific Beaches",
       es: "Coronado, Gorgona y Playas del Pacífico",
       travelFee: 60,
-      risksEn: ["Salt-Air Panel Corrosion", "Roof Waterproofing", "Septic / Well Pressure", "Termites (WDO)"],
-      risksEs: ["Corrosión Salina en Paneles", "Impermeabilización de Techos", "Séptico y Bombas", "Termitas / Comején"]
+      risksEn: ["Corrosion", "Roof", "Septic system", "Termites"],
+      risksEs: ["Corrosión", "Techo", "Sistema séptico", "Comején"]
     },
     boquete: {
       en: "Boquete & Chiriquí Highlands",
       es: "Boquete y Tierras Altas (Chiriquí)",
       travelFee: 75,
-      risksEn: ["Sloped Lot Drainage & Soil", "Heavy Rain Roof Flashing", "Hidden Mold & Humidity", "Backup Power / Grounding"],
-      risksEs: ["Drenaje en Terrenos Inclinados", "Filtraciones por Lluvia", "Humedad Oculta y Moho", "Puesta a Tierra y Respaldo"]
+      risksEn: ["Drainage", "Roof", "Moisture", "Backup power"],
+      risksEs: ["Drenaje", "Techo", "Humedad", "Planta eléctrica"]
     },
     pedasi: {
       en: "Pedasí, Playa Venao & Azuero",
       es: "Pedasí, Playa Venao y Azuero",
       travelFee: 110,
-      risksEn: ["Private Well & Reserve Tank", "Septic Drainage Field", "Coastal Corrosion", "Wood-Destroying Termites"],
-      risksEs: ["Pozo Privado y Tanque Reserva", "Campo de Drenaje Séptico", "Corrosión Costera", "Termitas en Madera"]
+      risksEn: ["Well and water tank", "Septic system", "Corrosion", "Termites"],
+      risksEs: ["Pozo y tanque de agua", "Sistema séptico", "Corrosión", "Comején"]
     },
     bocas_other: {
       en: "Bocas del Toro / Panamá Oeste / Other",
-      es: "Bocas del Toro / Panamá Oeste / Interior",
+      es: "Bocas del Toro / Panamá Oeste / Otra zona",
       travelFee: 90,
-      risksEn: ["Moisture & Structural Rot", "Off-Grid Solar/Water Systems", "Roof & Storm Readiness", "Electrical Safety"],
-      risksEs: ["Humedad y Deterioro Estructural", "Sistemas de Agua/Solar", "Techos y Tormentas", "Seguridad Eléctrica"]
+      risksEn: ["Moisture", "Water supply", "Roof", "Electrical panel"],
+      risksEs: ["Humedad", "Agua", "Techo", "Tablero eléctrico"]
     }
   };
 
@@ -111,8 +111,8 @@ a.quote-jump:hover {background:#d2e8ed}
       const jump = document.createElement("a");
       jump.className = "quote-jump";
       jump.href = "#" + document.querySelector(".hero .card").id;
-      jump.dataset.es = "Ver estimación y pedir cotización ↓";
-      jump.dataset.en = "See estimate and request a quote ↓";
+      jump.dataset.es = "Calcular el estimado ↓";
+      jump.dataset.en = "Estimate inspection cost ↓";
       lead.after(jump);
     }
   }
@@ -120,6 +120,15 @@ a.quote-jump:hover {background:#d2e8ed}
     language = lang;
     try { localStorage.setItem("inspect_lang", lang); } catch (_) { /* Optional. */ }
     document.documentElement.lang = lang;
+    const description = document.querySelector('meta[name="description"]');
+    if (description) {
+      const copy = description.getAttribute("data-meta-" + lang);
+      if (copy) description.content = copy;
+    }
+    document.querySelectorAll("[data-aria-en]").forEach((el) => {
+      const label = el.getAttribute("data-aria-" + lang);
+      if (label) el.setAttribute("aria-label",label);
+    });
     document.querySelectorAll("[data-en]").forEach((el) => {
       const txt = el.getAttribute("data-" + lang);
       if (txt !== null) el.textContent = txt;
@@ -244,7 +253,7 @@ a.quote-jump:hover {background:#d2e8ed}
     const {id} = draft;
     const msg = [spec.start + " (" + id + ").", ...key.split("\n").slice(2), spec.marker + spec.terms].join("\n");
     const title = document.createElement("strong");
-    title.textContent = es ? "Falta enviar el WhatsApp" : "One step left. Send the message";
+    title.textContent = es ? "Falta enviar el mensaje por WhatsApp" : "One step left. Send the message";
     const info = document.createElement("p");
     info.textContent = es
       ? "Abre WhatsApp, revisa el borrador y pulsa Enviar. La solicitud " + id + " aún no se ha enviado."
@@ -290,11 +299,11 @@ a.quote-jump:hover {background:#d2e8ed}
     button.dataset.es = "Preparar mensaje de WhatsApp →";
     button.dataset.en = "Prepare WhatsApp message →";
     const note = form.querySelector(".form-note");
-    note.dataset.es = "Podrás revisar el texto antes de enviarlo. No hace falta escribir tu número aquí.";
-    note.dataset.en = "Review the message before sending. No need to enter your number here.";
+    note.dataset.es = "Preparar el borrador no envía la solicitud ni reserva una visita.";
+    note.dataset.en = "Preparing a draft does not send a request or book a visit.";
     const sub = form.closest(".card").querySelector(".sub");
-    sub.dataset.es = "Consulta un estimado. Si te interesa, prepara un mensaje y envíalo desde tu WhatsApp para pedir la cotización.";
-    sub.dataset.en = "Check the estimate. To request a quote, prepare a message and send it from your WhatsApp.";
+    sub.dataset.es = "Elige la zona y el tamaño para ver el rango estimado. Puedes revisar el borrador antes de enviarlo por WhatsApp.";
+    sub.dataset.en = "Choose the location and size to see the estimated range. You can review the draft before sending it on WhatsApp.";
     statement.dataset.es = SPEC.es.terms;
     statement.dataset.en = SPEC.en.terms;
     for (const ev of ["input","change"]) form.addEventListener(ev,event => {

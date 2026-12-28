@@ -406,3 +406,6 @@ footer a:hover { text-decoration: underline; }
   .nav-links { display: none; }
   .hero { padding: 40px 0 50px; }
 }
+
+/* Keep zone links clear of the sticky header on a fragment jump. */
+.zone-chips[id] { scroll-margin-top: max(96px, 6rem); }

@@ -1,26 +1,37 @@
-# Panama Inspect Network (Red de Inspección Panamá)
+# Panama Inspect Network · Red de Inspección Panamá
 
-> Independent bilingual referral network connecting residential, expat, and commercial property buyers across Panama with licensed civil engineers (JTIA/SPIA) and InterNACHI-certified home inspectors.
+> Property inspection cost estimator and WhatsApp quote request in English and Spanish.
+> Calculadora de costos de inspección de propiedades y solicitud de cotización por WhatsApp en español e inglés.
 
-## Coverage Zones
-- Panama City (Punta Pacífica, Costa del Este, Santa María, San Francisco, Casco Viejo, Panamá Pacífico): Pre-purchase condos, houses, and developer handover snagging.
-- Coronado, Nueva Gorgona, Río Hato & Pacific Beaches: Coastal salt-air electrical corrosion, roof waterproofing, septic & pool inspections.
-- Boquete & Chiriquí Highlands: Sloped-lot drainage, heavy-rain roof flashing, hidden mold/humidity, and electrical grounding.
-- Pedasí, Playa Venao & Azuero Peninsula: Private water wells, reserve tanks, septic fields, termite/WDO checks, and coastal weathering.
+## How to request a quote
 
-## Typical 2026 Inspection Pricing Benchmarks (USD)
-- Condo / New-Build Snagging (<150 m²): $325–$475 (Panama City) / $385–$585 (Interior/Beaches)
-- Single-Family Home (150–300 m²): $450–$675 (Panama City) / $510–$785 (Interior/Beaches)
-- Luxury Villa / Estate (300+ m²): $650–$975 (Panama City) / $725–$1,150+ (Interior/Beaches)
+Select the property area and size for an estimate. Review the details and consent statement. If you agree, prepare the draft, review it and press Send in WhatsApp. The consent covers sharing the requester's WhatsApp number and inquiry details with Constructora Greco's to make contact, confirm coverage and quote the inspection. The provider confirms coverage, scope, price and timing. A request does not book an inspection.
 
-## Compliance & Independence
-- 100% independent of real estate agents, sellers, and developers.
-- Operates under explicit opt-in consent pursuant to Panama Law 81 of 2019 (Data Protection).
-- Bilingual English/Spanish photo-documented reports delivered in 24–48 hours; supports remote Friendly Nations and Qualified Investor real-estate closings.
+## Cómo pedir una cotización
 
-## Key Pages
-- Home & 5-Question Inspection Diagnostic: /
-- Panama City & New-Build Snagging: /panama-city.html
-- Coronado & Pacific Beaches Inspections: /coronado.html
-- Boquete & Chiriquí Home Inspections: /boquete.html
-- Pedasí & Azuero Property Inspections: /pedasi.html
+Elige la zona y el tamaño para ver un estimado. Revisa los datos y el permiso. Si estás de acuerdo, prepara el borrador, revísalo y pulsa Enviar en WhatsApp. El permiso autoriza compartir tu número de WhatsApp y los datos de la consulta con Constructora Greco's para contactarte, confirmar la cobertura y cotizar la inspección. El prestador confirma la cobertura, el alcance, el precio y los plazos. La solicitud no reserva una visita.
+
+## Calculator inputs · Datos de la calculadora
+
+Base ranges in USD for planning only. Rangos base orientativos en USD.
+
+- Apartment under 150 m² / Apartamento de menos de 150 m² — $325–$475
+- House or apartment from 150 to 300 m² / Casa o apartamento de 150 a 300 m² — $450–$675
+- Property over 300 m² / Propiedad de más de 300 m² — $650–$975
+- Commercial or multiple units / Comercial o varias unidades — $850–$1,450
+
+The calculator adds an area allowance to both endpoints. La calculadora suma un monto por zona a ambos extremos del rango.
+
+- Panama City / Ciudad de Panamá — $0
+- Coronado or Pacific beaches / Coronado o playas del Pacífico — $60
+- Boquete or Chiriquí / Boquete o Chiriquí — $75
+- Pedasí or Azuero / Pedasí o Azuero — $110
+- Bocas del Toro, Panama West or other / Bocas del Toro, Panamá Oeste u otra zona — $90
+
+## Pages · Páginas
+
+- Calculator / Calculadora — /
+- Panama City / Ciudad de Panamá — /panama-city.html
+- Coronado and Pacific beaches / Coronado y playas del Pacífico — /coronado.html
+- Boquete and Chiriquí / Boquete y Chiriquí — /boquete.html
+- Pedasí and Azuero / Pedasí y Azuero — /pedasi.html
