@@ -120,7 +120,7 @@ a.quote-jump:hover {background:#d2e8ed}
   // in memory. A tagged link or referring host is a hint, never proof of a sale.
   function taggedSource() {
     const tags = new URLSearchParams(location.search).getAll("utm_source");
-    const allowed = ["facebook", "instagram", "reddit", "whatsapp", "google", "email", "partner", "qr", "direct", "share", "related", "facebook-expats", "facebook-coronado"];
+    const allowed = ["facebook", "instagram", "reddit", "whatsapp", "google", "email", "partner", "qr", "direct", "share", "related", "facebook-expats", "facebook-coronado", "facebook-g01", "facebook-g02", "facebook-g03"];
     return tags.length === 1 && allowed.includes(tags[0]) ? "tag-" + tags[0] : "";
   }
   function referringSource() {
