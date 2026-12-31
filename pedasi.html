@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-route="pedasi" lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,9 +10,15 @@
   <meta property="og:description" content="Estimate inspection costs in Pedasí. Send the draft on WhatsApp for a quote. The provider confirms coverage, scope, price and timing." />
   <meta property="og:url" content="https://panamapropertyinspect.com/pedasi.html" />
   <link rel="canonical" href="https://panamapropertyinspect.com/pedasi.html" />
-  <link rel="stylesheet" href="styles.css?v=20261230links1" />
-  <script type="application/ld+json">
-{
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#164f3e" />
+  <meta property="og:image" content="https://panamapropertyinspect.com/assets/pedasi.webp" />
+  <meta property="og:image:alt" content="Illustrative property scene in Pedasí" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="preload" href="assets/sans0.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=20261231quote1" />
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
   "url": "https://panamapropertyinspect.com/pedasi.html",
@@ -22,350 +28,88 @@
     "en",
     "es"
   ]
-}
-  </script>
-  <script type="application/ld+json">
-{
+}</script>
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "inLanguage": "en",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I request a quote?",
+      "name": "What affects the estimate?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Review your choices and the consent statement. If you agree, prepare the draft and send it in WhatsApp. Your permission covers sharing your number and inquiry with Constructora Greco's for this quote."
+        "text": "The starting range depends on property size and type. The calculator adds a travel allowance for locations outside Panama City. Ask for the full price in writing, including travel."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the estimate a final price?",
+      "name": "Can I use the report before closing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The estimate is a guide. Confirm coverage, scope, travel costs and the total price with the provider before agreeing to a visit."
+        "text": "Give the inspector your signing date and ask when you will receive the written report and photos. Confirm any timing before booking."
       }
     },
     {
       "@type": "Question",
-      "name": "When can the visit take place?",
+      "name": "Who handles my request?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sending a request does not book a visit. Ask the provider to confirm availability, who would inspect the property, their qualifications, and the format, language and delivery date of any report."
+        "text": "Panama Inspect Network prepares your request. With your permission, it can go to Constructora Greco’s for a quote. Sending a message does not book a visit."
       }
     }
   ]
-}
-  </script>
+}</script>
+  <script defer src="config.js"></script>
+  <script defer src="app.js?v=20261231quote1"></script>
 </head>
-<body data-default-zone="pedasi">
-  <header>
-    <div class="container nav-row">
-      <a class="brand" href="/">
-        <span class="brand-badge">PI</span>
-        <span data-en="Panama Inspect Network" data-es="Red de Inspección Panamá">Panama Inspect Network</span>
-      </a>
-      <nav class="nav-links">
-        <a href="#red-flags" data-en="What to ask" data-es="Qué preguntar">What to ask</a>
-        <a href="#pricing" data-en="Cost guide" data-es="Costos">Cost guide</a>
-        <a href="#zones" data-en="Areas" data-es="Zonas">Areas</a>
-        <a href="#faq" data-en="FAQ" data-es="Preguntas">FAQ</a>
-      </nav>
-      <div class="lang-toggle" role="group" aria-label="Language" data-aria-en="Language" data-aria-es="Idioma">
-        <button type="button" data-lang-btn="en" class="active">EN</button>
-        <button type="button" data-lang-btn="es">ES</button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow" data-en="Pedasí, Playa Venao and Azuero" data-es="Pedasí, Playa Venao y Azuero">Pedasí, Playa Venao and Azuero</span>
-          <h1 data-en="Estimate the cost of a home inspection in Pedasí" data-es="Estima el costo de inspeccionar una casa en Pedasí">Estimate the cost of a home inspection in Pedasí</h1>
-          <p class="lead" data-en="Does the property have a well? Ask what checks on the water system are available. Review the draft and send it on WhatsApp to request a quote. The provider confirms coverage, scope, price and timing." data-es="¿La propiedad tiene pozo? Pregunta qué se puede revisar del sistema de agua. Para cotizar, revisa el borrador y envíalo por WhatsApp. El prestador confirma la cobertura, el alcance, el precio y los plazos.">Does the property have a well? Ask what checks on the water system are available. Review the draft and send it on WhatsApp to request a quote. The provider confirms coverage, scope, price and timing.</p>
-
-          <div class="trust-pills">
-            <div class="trust-pill">
-              <strong data-en="Location" data-es="Ubicación">Location</strong>
-              <span data-en="Check that the area matches your property." data-es="Verifica que la zona coincida con tu propiedad.">Check that the area matches your property.</span>
-            </div>
-            <div class="trust-pill">
-              <strong data-en="Scope" data-es="Alcance">Scope</strong>
-              <span data-en="Ask which checks and reports are included." data-es="Pregunta qué revisiones e informes se incluyen.">Ask which checks and reports are included.</span>
-            </div>
-            <div class="trust-pill">
-              <strong data-en="Total cost" data-es="Costo total">Total cost</strong>
-              <span data-en="Ask if travel costs are included." data-es="Confirma si el precio incluye el traslado.">Ask if travel costs are included.</span>
-            </div>
-            <div class="trust-pill">
-              <strong data-en="Timing" data-es="Plazos">Timing</strong>
-              <span data-en="Ask for a visit date and a report deadline." data-es="Consulta la fecha de visita y la de entrega del informe.">Ask for a visit date and a report deadline.</span>
-            </div>
-          </div>
-
-          <div class="zone-chips" id="zones">
-            <a href="panama-city.html" data-en="Panama City →" data-es="Ciudad de Panamá →">Panama City →</a>
-            <a href="coronado.html" data-en="Coronado and Pacific beaches →" data-es="Coronado y playas del Pacífico →">Coronado and Pacific beaches →</a>
-            <a href="boquete.html" data-en="Boquete and Chiriquí →" data-es="Boquete y Chiriquí →">Boquete and Chiriquí →</a>
-            <a href="pedasi.html" data-en="Pedasí and Azuero →" data-es="Pedasí y Azuero →">Pedasí and Azuero →</a>
-          </div>
-        </div>
-
-        <div class="card" id="diagnostic">
-          <h2 data-en="Estimate your inspection cost" data-es="Calcula el costo aproximado">Estimate your inspection cost</h2>
-          <p class="sub" data-en="Choose the location and size to see the estimated range. You can review the draft before sending it on WhatsApp." data-es="Elige la zona y el tamaño para ver el rango estimado. Puedes revisar el borrador antes de enviarlo por WhatsApp.">Choose the location and size to see the estimated range. You can review the draft before sending it on WhatsApp.</p>
-
-          <p id="quote-unavailable" role="status"><span lang="en">If the form does not load, enable JavaScript and reload this page. No request has been sent.</span><br><span lang="es">Si el formulario no carga, activa JavaScript y vuelve a cargar la página. No has enviado ninguna solicitud.</span></p>
-          <form hidden id="diagnosticForm">
-            <div class="field">
-              <label for="profile" data-en="1. Which option describes you?" data-es="1. ¿Cuál es tu perfil?">1. Which option describes you?</label>
-              <select id="profile" required>
-                <option value="Expat / Foreign Buyer (Residency or Relocation)">Foreign buyer</option>
-                <option value="New-Build Condo/Home Buyer (Developer Handover)">New-build buyer</option>
-                <option value="Local Panamanian Buyer / Homeowner">Local buyer or owner</option>
-                <option value="Remote Investor (Buying from Abroad)">Remote investor</option>
-                <option value="Real Estate Agent / Relocation Advisor">Agent or advisor</option>
-              </select>
-            </div>
-
-            <div class="two-col">
-              <div class="field">
-                <label for="zone" data-en="2a. Property location" data-es="2a. Zona de la propiedad">2a. Property location</label>
-                <select id="zone" required>
-                  <option value="panama_city">Panama City</option>
-                  <option value="coronado">Coronado or Pacific beaches</option>
-                  <option value="boquete">Boquete or Chiriquí</option>
-                  <option value="pedasi" selected>Pedasí or Azuero</option>
-                  <option value="bocas_other">Bocas del Toro, Panama West or other</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="size" data-en="2b. Size or type" data-es="2b. Tamaño o tipo">2b. Size or type</label>
-                <select id="size" required>
-                  <option value="condo_small">Apartment under 150 m²</option>
-                  <option value="house_mid" selected>House or apartment from 150 to 300 m²</option>
-                  <option value="villa_large">Villa or property over 300 m²</option>
-                  <option value="commercial">Commercial or multiple units</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="outcome" data-en="3. What do you need?" data-es="3. ¿Qué necesitas?">3. What do you need?</label>
-              <select id="outcome" required>
-                <option value="Pre-purchase full inspection before signing/closing">Pre-purchase inspection</option>
-                <option value="New-build developer snagging / punchlist before handover">Pre-handover inspection</option>
-                <option value="Moisture, roof leak, mold, or structural crack evaluation">Moisture, leaks or cracks</option>
-                <option value="Remote inspection + live video walkthrough">Remote video inspection</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="blocker" data-en="4. What matters most to you?" data-es="4. ¿Cuál es tu prioridad?">4. What matters most to you?</label>
-              <select id="blocker" required>
-                <option value="Hard to find an independent bilingual inspector">Independent bilingual inspector</option>
-                <option value="Tight closing deadline (need inspection within 7 days)">Closing in under 7 days</option>
-                <option value="Buying remotely and need someone trustworthy on site">Buying remotely</option>
-                <option value="Unsure what Panama-specific defects to verify">Which defects to check</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="budget" data-en="5. Your inspection budget" data-es="5. Tu presupuesto para la inspección">5. Your inspection budget</label>
-              <select id="budget" required>
-                <option value="$325–$500 USD">USD 325 to 500</option>
-                <option value="$500–$800 USD" selected>USD 500 to 800</option>
-                <option value="$800–$1,200+ USD">USD 800 to 1200 or more</option>
-                <option value="Custom Commercial">Commercial quote</option>
-              </select>
-            </div>
-
-            <div class="estimate-box">
-              <div class="estimate-top">
-                <span class="estimate-label" data-en="Estimated range" data-es="Rango orientativo">Estimated range</span>
-                <span class="estimate-price" id="estPrice">$560 – $785 USD</span>
-              </div>
-              <div class="estimate-label" style="margin-top:0.65rem" data-en="Ask about these items" data-es="Consulta si se incluye">Ask about these items</div>
-              <div class="risk-tags" id="riskTags"></div>
-            </div>
-
-            <div class="two-col">
-              <div class="field">
-                <label for="fullName" data-en="Your Name" data-es="Tu Nombre">Your Name</label>
-                <input id="fullName" disabled hidden type="text" required data-placeholder-en="e.g. Mark Reynolds" data-placeholder-es="Ej. Carlos Mendoza" placeholder="e.g. Mark Reynolds" />
-              </div>
-              <div class="field">
-                <label for="phone" data-en="WhatsApp / Phone" data-es="WhatsApp / Teléfono">WhatsApp / Phone</label>
-                <input id="phone" disabled hidden type="tel" required data-placeholder-en="+1 / +507..." data-placeholder-es="+507 6XXX-XXXX" placeholder="+1 / +507..." />
-              </div>
-            </div>
-
-            <div class="two-col">
-              <div class="field">
-                <label for="email" data-en="Email" data-es="Correo Electrónico">Email</label>
-                <input id="email" disabled hidden type="email" required placeholder="you@email.com" />
-              </div>
-              <div class="field">
-                <label for="notes" data-en="Closing Date / Property Link (Optional)" data-es="Fecha de Cierre / Enlace (Opcional)">Closing Date / Property Link (Optional)</label>
-                <input id="notes" type="text" data-placeholder-en="e.g. Closing Jan 15, Coronado" data-placeholder-es="Ej. Entrega 15 ene, Costa del Este" placeholder="e.g. Closing Jan 15, Coronado" />
-              </div>
-            </div>
-
-            <label class="consent-row">
-              <input id="ley81Consent" type="checkbox" required />
-              <span data-en="I authorize Panama Inspect Network to share my WhatsApp number and these inquiry details with Constructora Greco&#x27;s only to contact me, confirm coverage and quote the inspection." data-es="Autorizo a Red de Inspección Panamá a compartir mi número de WhatsApp y los datos de esta consulta con Constructora Greco&#x27;s únicamente para contactarme, confirmar cobertura y cotizar la inspección.">I authorize Panama Inspect Network to share my WhatsApp number and these inquiry details with Constructora Greco&#x27;s only to contact me, confirm coverage and quote the inspection.</span>
-            </label>
-
-            <button class="btn-primary" type="submit" data-en="Prepare WhatsApp message →" data-es="Preparar mensaje de WhatsApp →">Prepare WhatsApp message →</button>
-            <p class="form-note" data-en="Preparing a draft does not send a request or book a visit." data-es="Preparar el borrador no envía la solicitud ni reserva una visita.">Preparing a draft does not send a request or book a visit.</p>
-          </form>
-
-          <div id="resultPanel" class="result-panel" role="status" aria-live="polite"></div>
-          <aside class="share-tool" hidden>
+<body class="property">
+  <p id="quote-unavailable" role="status"><span lang="en">To get a quote, enable JavaScript and reload.</span> <span lang="es">Para cotizar, activa JavaScript y recarga.</span></p>
+  <div id="app"><header class="top wrap"><a href="/" class="brand"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 39V14L25 4v35M10 39V18l8-3v24M25 13l15 7v19M32 18v21M1 39h42" /></svg>Panama Inspect</a><a href="#local">What to check</a><a href="#faq">Questions</a><nav class="langs" aria-label="Language"><button disabled type="button" lang="en" aria-pressed="true" data-lang="en">EN</button><button disabled type="button" lang="es" aria-pressed="false" data-lang="es">ES</button></nav></header>
+    <main><section class="propHero">
+    <figure><img style="object-position:64% 46%" src="assets/pedasi.webp" srcset="assets/pedasi-800.webp 800w, assets/pedasi.webp 1440w" sizes="(max-width: 820px) 100vw, (max-width: 1600px) 50vw, 800px" width="1440" height="960" alt="Illustrative property scene in Pedasí" decoding="async" fetchpriority="high"><figcaption><i></i><span id="caption">Pedasí</span></figcaption></figure>
+    <div class="propMain">
+    <h1>Home inspections <em>in Pedasí.</em></h1>
+    <p class="deck">Property with a well? Ask about water storage.</p>
+    <div id="diagnostic" class="picks"><label class="pick withico" for="zone"><span>Location</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5.8-8 12-8 12S4 15.8 4 10a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="2.9" /></svg><select disabled id="zone" required data-field=""><option value="panama_city">Panama City</option><option value="coronado">Coronado</option><option value="boquete">Boquete</option><option selected value="pedasi">Pedasí</option><option value="bocas_other">Other area</option></select><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></label><label class="pick withico" for="size"><span>Property</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3H3v18h18V3h-6M3 11h6v5m0 5v-1m12-9h-5m-3 0H9" /></svg><select disabled id="size" required data-field=""><option value="condo_small">Condo &lt;150 m²</option><option selected value="house_mid">150–300 m²</option><option value="villa_large">Over 300 m²</option><option value="commercial">Commercial</option></select><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></label></div>
+    <div id="pricing" class="total"><div class="row"><div><span>Estimated cost</span><small id="fee">Includes $110 for travel</small></div><div class="price" aria-live="polite"><span id="price">$560–$785</span><small>USD</small></div></div></div>
+    <button disabled class="primary" type="button" id="start"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.6a9.3 9.3 0 1 1 3.4 3.2L2.7 21z" /><path d="M8 7q-.9.25-.65 2.1c.55 4.3 4.3 7.3 7.45 7.3q1.6 0 1.85-1.65l-2.65-1.38-1.15 1.02a8.3 8.3 0 0 1-3.32-3.22l.95-1.32L9.15 7Z" fill="currentColor" stroke="none" /></svg><span>Request a written quote</span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7" /></svg></button>
+    <p class="disclose">Review your request before sending it on WhatsApp. Ask Constructora Greco’s to confirm the scope, price and date.</p>
+    </div></section>
+    <section id="local"><span id="red-flags"></span><div class="wrap"><div><div class="kicker" id="region">Pedasí, Playa Venao &amp; Azuero</div><h2>What to ask before the visit</h2></div><div><p id="tip">“Do you inspect the water tank and septic system, or should I arrange a separate visit?”</p><div id="risks"><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6" /></svg>Well and water tank</span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6" /></svg>Septic system</span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6" /></svg>Corrosion</span><span><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6" /></svg>Termites</span></div></div></div></section>
+    <section class="bottom wrap" id="faq"><div><h2>Before you book</h2></div><div><details><summary>What affects the estimate?<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16" /></svg></summary><p>The starting range depends on property size and type. The calculator adds a travel allowance for locations outside Panama City. Ask for the full price in writing, including travel.</p></details><details><summary>Can I use the report before closing?<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16" /></svg></summary><p>Give the inspector your signing date and ask when you will receive the written report and photos. Confirm any timing before booking.</p></details><details><summary>Who handles my request?<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M12 4v16" /></svg></summary><p>Panama Inspect Network prepares your request. With your permission, it can go to Constructora Greco’s for a quote. Sending a message does not book a visit.</p></details></div></section></main></div>
+  <section id="scope" class="guide wrap">
+    <h2 data-en="Check the water supply" data-es="Revisa el suministro de agua">Check the water supply</h2>
+    <div><p data-en="For a house in Pedasí or Playa Venao, ask whether the well, pump, storage tank and septic system need a separate specialist. The estimate includes $110 for travel. Confirm the trip cost for your exact location." data-es="Para una casa en Pedasí o Playa Venao, pregunta si el pozo, la bomba, el tanque y el sistema séptico requieren otro especialista. El estimado incluye $110 de traslado. Confirma el importe hasta tu propiedad.">For a house in Pedasí or Playa Venao, ask whether the well, pump, storage tank and septic system need a separate specialist. The estimate includes $110 for travel. Confirm the trip cost for your exact location.</p></div>
+  </section>
+  <div class="wrap"><aside class="share-tool" hidden>
             <strong data-es="¿Están comparando casas juntos?" data-en="Comparing homes together?">Comparing homes together?</strong>
             <span data-es="Comparte la calculadora sin tus datos ni el presupuesto." data-en="Share the calculator without your details or estimate.">Share the calculator without your details or estimate.</span>
             <div class="share-actions">
-              <button type="button" class="send-link" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 11H3v10h18V11h-2"/></svg><span data-es="Compartir" data-en="Share">Share</span></button>
-              <button type="button" class="copy-link"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></svg><span data-es="Copiar enlace" data-en="Copy link">Copy link</span></button>
+              <button type="button" class="send-link" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5M5 11H3v10h18V11h-2" /></svg><span data-es="Compartir" data-en="Share">Share</span></button>
+              <button type="button" class="copy-link"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2" /><path d="M16 5V3H3v13h2" /></svg><span data-es="Copiar enlace" data-en="Copy link">Copy link</span></button>
             </div>
             <output aria-live="polite"></output>
-            <input aria-label="Public link" data-aria-es="Enlace público" data-aria-en="Public link" type="text" readonly hidden />
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" id="red-flags">
-      <div class="container">
-        <div class="sec-head">
-          <h2 data-en="What would you like the inspector to check?" data-es="¿Qué quieres que se revise durante la visita?">What would you like the inspector to check?</h2>
-          <p data-en="Use these questions to agree on the scope with the provider." data-es="Estas preguntas te ayudan a acordar el alcance con el prestador.">Use these questions to agree on the scope with the provider.</p>
-        </div>
-
-        <div class="grid-3">
-          <div class="info-card">
-            <span class="badge-warn" data-en="Moisture" data-es="Humedad">Moisture</span>
-            <h3 data-en="What if I noticed a stain?" data-es="¿Y si vi una mancha?">What if I noticed a stain?</h3>
-            <p data-en="Point out where it appeared. Ask if the visit covers that part of the roof, wall or ceiling and how findings would be documented." data-es="Indica dónde apareció. Pregunta si la visita incluye esa parte del techo, la pared o el cielo raso y cómo se documentarían los hallazgos.">Point out where it appeared. Ask if the visit covers that part of the roof, wall or ceiling and how findings would be documented.</p>
-          </div>
-          <div class="info-card">
-            <span class="badge-warn" data-en="Electrical system" data-es="Sistema eléctrico">Electrical system</span>
-            <h3 data-en="What will the inspection cover?" data-es="¿Qué incluye la revisión eléctrica?">What will the inspection cover?</h3>
-            <p data-en="Ask which parts of the electrical panel and outlets would be checked and which tests would require a separate quote." data-es="Consulta qué partes del tablero y los tomacorrientes se revisarían y qué pruebas requieren una cotización aparte.">Ask which parts of the electrical panel and outlets would be checked and which tests would require a separate quote.</p>
-          </div>
-          <div class="info-card">
-            <span class="badge-warn" data-en="Water and drainage" data-es="Agua y drenaje">Water and drainage</span>
-            <h3 data-en="What if the house has its own well?" data-es="¿Y si la casa tiene pozo propio?">What if the house has its own well?</h3>
-            <p data-en="Mention any well, storage tank or septic system. Ask which items are included and whether you need to arrange access." data-es="Menciona si hay pozo, tanque de reserva o sistema séptico. Pregunta qué se incluye y si debes coordinar el acceso.">Mention any well, storage tank or septic system. Ask which items are included and whether you need to arrange access.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="band alt" id="pricing">
-      <div class="container">
-        <div class="sec-head">
-          <h2 data-en="Inspection cost examples in USD" data-es="Ejemplos de costos de inspección en USD">Inspection cost examples in USD</h2>
-          <p data-en="These examples are for planning. The calculator uses a base range plus an allowance for the selected area. Ask the provider for the final price and scope." data-es="Usa estos ejemplos como orientación. La calculadora suma al rango base un monto según la zona elegida. Confirma el precio final y el alcance con el prestador.">These examples are for planning. The calculator uses a base range plus an allowance for the selected area. Ask the provider for the final price and scope.</p>
-        </div>
-
-        <table class="pricing-table">
-          <thead>
-            <tr>
-              <th data-en="Property type" data-es="Tipo de propiedad">Property type</th>
-              <th data-en="Panama City" data-es="Ciudad de Panamá">Panama City</th>
-              <th data-en="Coronado / Boquete / Pedasí" data-es="Coronado / Boquete / Pedasí">Coronado / Boquete / Pedasí</th>
-              <th data-en="Items to ask about" data-es="Qué consultar">Items to ask about</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong data-en="Apartment under 150 m²" data-es="Apartamento de menos de 150 m²">Apartment under 150 m²</strong></td>
-              <td>$325 – $475</td>
-              <td>$385 – $585</td>
-              <td data-en="Finishes, plumbing and windows" data-es="Acabados, plomería y ventanas">Finishes, plumbing and windows</td>
-            </tr>
-            <tr>
-              <td><strong data-en="House or apartment, 150–300 m²" data-es="Casa o apartamento de 150 a 300 m²">House or apartment, 150–300 m²</strong></td>
-              <td>$450 – $675</td>
-              <td>$510 – $785</td>
-              <td data-en="Roof, moisture and electrical panel" data-es="Techo, humedad y tablero eléctrico">Roof, moisture and electrical panel</td>
-            </tr>
-            <tr>
-              <td><strong data-en="Property over 300 m²" data-es="Propiedad de más de 300 m²">Property over 300 m²</strong></td>
-              <td>$650 – $975</td>
-              <td>$725 – $1,150+</td>
-              <td data-en="Pool, generator and solar equipment" data-es="Piscina, planta eléctrica y equipos solares">Pool, generator and solar equipment</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="band" id="faq">
-      <div class="container">
-        <div class="sec-head">
-          <h2 data-en="Frequently asked questions" data-es="Preguntas frecuentes">Frequently asked questions</h2>
-        </div>
-
-        <details class="faq" open>
-          <summary data-en="How do I request a quote?" data-es="¿Cómo pido una cotización?">How do I request a quote?</summary>
-          <p data-en="Review your choices and the consent statement. If you agree, prepare the draft and send it in WhatsApp. Your permission covers sharing your number and inquiry with Constructora Greco&#x27;s for this quote." data-es="Revisa tus opciones y el permiso para compartir los datos. Si estás de acuerdo, prepara el borrador y envíalo por WhatsApp. Así autorizas a compartir tu número y los datos de la consulta con Constructora Greco&#x27;s para esta cotización.">Review your choices and the consent statement. If you agree, prepare the draft and send it in WhatsApp. Your permission covers sharing your number and inquiry with Constructora Greco&#x27;s for this quote.</p>
-        </details>
-
-        <details class="faq">
-          <summary data-en="Is the estimate a final price?" data-es="¿El estimado es el precio final?">Is the estimate a final price?</summary>
-          <p data-en="The estimate is a guide. Confirm coverage, scope, travel costs and the total price with the provider before agreeing to a visit." data-es="El estimado es orientativo. Antes de acordar una visita, confirma con el prestador la cobertura, el alcance, el traslado y el precio total.">The estimate is a guide. Confirm coverage, scope, travel costs and the total price with the provider before agreeing to a visit.</p>
-        </details>
-
-        <details class="faq">
-          <summary data-en="When can the visit take place?" data-es="¿Cuándo podría hacerse la visita?">When can the visit take place?</summary>
-          <p data-en="Sending a request does not book a visit. Ask the provider to confirm availability, who would inspect the property, their qualifications, and the format, language and delivery date of any report." data-es="Enviar la solicitud no reserva una visita. Pide al prestador que confirme disponibilidad, quién haría la inspección y qué acreditaciones tiene. Si necesitas un informe, consulta el formato, el idioma y la fecha de entrega.">Sending a request does not book a visit. Ask the provider to confirm availability, who would inspect the property, their qualifications, and the format, language and delivery date of any report.</p>
-        </details>
-      </div>
-    </section>
-  <div class="container related-wrap">
-      <a class="related-tool" data-destination="https://hermeticidadgaspanama.com/" href="https://hermeticidadgaspanama.com/?lang=en&amp;utm_source=related" rel="noopener noreferrer" target="_blank">
+            <input aria-label="Public link" data-aria-es="Enlace público" data-aria-en="Public link" type="text" readonly hidden>
+          </aside></div>
+  <section class="foot" id="zones">
+    <div class="wrap">
+      <h2 data-en="Estimates by area" data-es="Estimados por zona">Estimates by area</h2>
+      <nav class="zone-chips"><a href="panama-city.html" data-en="Panama City" data-es="Ciudad de Panamá">Panama City</a>
+      <a href="coronado.html" data-en="Coronado and Pacific beaches" data-es="Coronado y playas del Pacífico">Coronado and Pacific beaches</a>
+      <a href="boquete.html" data-en="Boquete and Chiriquí" data-es="Boquete y Chiriquí">Boquete and Chiriquí</a>
+      <a href="pedasi.html" data-en="Pedasí and Azuero" data-es="Pedasí y Azuero">Pedasí and Azuero</a></nav>
+      <a class="related-tool" data-destination="https://hermeticidadgaspanama.com/" href="https://hermeticidadgaspanama.com/?lang=en&utm_source=related" rel="noopener noreferrer" target="_blank">
         <strong data-es="¿También necesitas cotizar la prueba de gas?" data-en="Need a separate estimate for a gas test?">Need a separate estimate for a gas test?</strong>
         <span data-es="Calcular la prueba de hermeticidad →" data-en="Estimate a gas test →">Estimate a gas test →</span>
       </a>
     </div>
-  </main>
-
-  <footer>
-    <div class="container footer-grid">
-      <div>
-        <strong style="color:#fff;" data-en="Panama Inspect Network" data-es="Red de Inspección Panamá">Panama Inspect Network</strong>
-        <p style="margin:6px 0 0;max-width:52ch;" data-en="Use the estimate to plan your request. The provider confirms coverage, scope, price and timing." data-es="El estimado te sirve para planificar la consulta. El prestador confirma la cobertura, el alcance, el precio y los plazos.">Use the estimate to plan your request. The provider confirms coverage, scope, price and timing.</p>
-      </div>
-      <div>
-        <div style="margin-bottom:6px;color:#fff;font-weight:700;" data-en="Estimates by area" data-es="Estimados por zona">Estimates by area</div>
-        <div><a href="panama-city.html" data-en="Panama City" data-es="Ciudad de Panamá">Panama City</a></div>
-        <div><a href="coronado.html" data-en="Coronado and Pacific beaches" data-es="Coronado y playas del Pacífico">Coronado and Pacific beaches</a></div>
-        <div><a href="boquete.html" data-en="Boquete and Chiriquí" data-es="Boquete y Chiriquí">Boquete and Chiriquí</a></div>
-        <div><a href="pedasi.html" data-en="Pedasí and Azuero" data-es="Pedasí y Azuero">Pedasí and Azuero</a></div>
-      </div>
-    </div>
-  </footer>
-
-  <script src="config.js"></script>
-  <script src="app.js?v=20261230groups1"></script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      const note = document.getElementById("quote-unavailable");
-      if (!note || note.hidden) return;
-      const cfg = window.LEADGEN_CONFIG;
-      const form = document.querySelector("form");
-      if (cfg && cfg.leadPrefix === "INSP" && /^[1-9][0-9]{7,14}$/.test(cfg.whatsappNumber) &&
-          ["es","en"].includes(cfg.defaultLang) && !cfg.webhookUrl && form && document.querySelector(".hero .quote-jump") &&
-          form.querySelector('button[type="submit"]')?.dataset.en === "Prepare WhatsApp message →" &&
-          form.querySelector("#ley81Consent")?.required && form.querySelector(".consent-row span")?.textContent.includes("WhatsApp")) {
-        form.hidden = false;
-        note.hidden = true;
-      }
-    });
-  </script>
+  </section>
+  <footer><div class="wrap">
+    <strong data-en="Panama Inspect Network" data-es="Red de Inspección Panamá">Panama Inspect Network</strong>
+    <p data-en="Estimates are for planning. Confirm the scope, price and availability with the provider." data-es="Los estimados son orientativos. Confirma con el proveedor el alcance, el precio y la disponibilidad.">Estimates are for planning. Confirm the scope, price and availability with the provider.</p>
+    <span data-en="Illustrative AI imagery" data-es="Imágenes ilustrativas generadas con IA">Illustrative AI imagery</span>
+  </div></footer>
+  <dialog id="drawer" aria-labelledby="dtitle"></dialog>
 </body>
 </html>
