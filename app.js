@@ -92,7 +92,94 @@ const areaGuide={"index":["A quote you can compare","Una cotización que puedas 
     try { channel = taggedSource() || referringSource(); } catch (_) { /* Signal unavailable. */ }
     return "[SRC-V1|" + channel + "|" + page + "]";
   }
-  const requestSource = sourceLine();
+  // Count group sessions only. No cookie, form fields, personal contact details or URL are sent.
+  function groupSession(source) {
+    const off={source, ready(){}, prepare(){}, click(){}};
+    try {
+      const stop=Date.parse('2027-01-13T00:00:00-05:00');
+      if(Date.now()>=stop || location.origin!==cfg.domain || navigator.webdriver ||
+         navigator.globalPrivacyControl || navigator.doNotTrack==='1' ||
+         /bot\b|crawler|spider|facebookexternalhit|headlesschrome|preview|facebot/i.test(navigator.userAgent))return off;
+      const channelPattern=/^facebook-(expats|coronado|g0[123])$/;
+      const [,raw,pageToken]=source.split('|'), page=pageToken.slice(0,-1);
+      if(page==='unknown')return off;
+      const key='lg-group-v1', now=Date.now();
+      let prev=null;
+      try { prev=JSON.parse(sessionStorage.getItem(key)); }catch(_){}
+      const valid=prev && /^[0-9a-f]{32}$/.test(prev.sid) && channelPattern.test(prev.group) &&
+          Number.isFinite(prev.at) && prev.at<=now && now-prev.at<1800000;
+      function clearSource(){
+        try {sessionStorage.removeItem(key)} catch(_){}
+        return off;
+      }
+      let group=raw.startsWith('tag-')?raw.slice(4):'';
+      if(!channelPattern.test(group)){
+        // Only continue the same tab on a reload or an internal calculator link.
+        if(!valid || new URLSearchParams(location.search).has('utm_source') || raw!=='unknown' && !raw.startsWith('ref-'))return clearSource();
+        const reload=['reload','back_forward'].includes(performance.getEntriesByType('navigation')[0]?.type) &&
+            prev.page===page && history.state?.lgSession===prev.sid;
+        const internal=document.referrer && new URL(document.referrer).origin===location.origin &&
+            new URL(document.referrer).pathname===prev.path && raw==='unknown';
+        if(!reload && !internal)return clearSource();
+        group=prev.group;
+      }
+      const hex=bytes=>Array.from(bytes,b=>b.toString(16).padStart(2,'0')).join('');
+      const sid=valid && prev.group===group?prev.sid:hex(crypto.getRandomValues(new Uint8Array(16)));
+      const promises=new WeakMap();
+      const channel='[SRC-V1|tag-'+group+'|'+page+']';
+      const send=async event=>{
+        try {
+          if(Date.now()>=stop)return;
+          const res=await fetch('https://lg-pty-f3ea033327.netlify.app/.netlify/functions/registro',{
+            method:'POST',body:[group,page,sid,event].join('|'),keepalive:true,credentials:'omit',
+            referrerPolicy:'no-referrer',cache:'no-store',redirect:'error'
+          });
+          return res.ok;
+        } catch(_) {return false}
+      };
+      let viewed=false;
+      function visible(){
+        if(viewed || document.visibilityState!=='visible' || document.prerendering)return;
+        viewed=true;
+        document.removeEventListener('visibilitychange',visible);
+        document.removeEventListener('prerenderingchange',visible);
+        try {
+          sessionStorage.setItem(key,JSON.stringify({sid,group,page,path:location.pathname,at:now}));
+          history.replaceState({...history.state,lgSession:sid},'');
+        }catch(_){}
+        send('view').then(ok=>{
+          if(!ok)window.addEventListener('online',()=>send('view'),{once:true});
+        });
+      }
+      return {source:channel,
+        ready(){
+          try {
+            document.addEventListener('visibilitychange',visible);
+            document.addEventListener('prerenderingchange',visible);
+            visible();
+          }catch(_){}
+        },
+        prepare(el,id){
+          try {
+            promises.delete(el);
+            if(!/^(PET-\d{8}-[A-F0-9]{10}|(?:GAS|INSP)-\d{8}-[A-F0-9]{8})$/.test(id))return;
+            const bytes=new TextEncoder().encode('leadgen-v1|'+id);
+            promises.set(el,crypto.subtle.digest('SHA-256',bytes).then(b=>hex(new Uint8Array(b))).catch(()=>''));
+          }catch(_){}
+        },
+        click(e,el){
+          try {
+            if(!e.isTrusted || e.defaultPrevented || !viewed ||
+               !(e.type==='click' && e.button===0 || e.type==='auxclick' && e.button===1))return;
+            const pending=promises.get(el);
+            if(pending)pending.then(proof=>{if(proof && !e.defaultPrevented)send(proof)});
+          }catch(_){}
+        }
+      };
+    } catch(_) {return off}
+  }
+  const meter=groupSession(sourceLine());
+  const requestSource=meter.source;
 
   // Language is the only shareable option. Never copy arbitrary query data.
   let renderedSearch;
@@ -408,15 +495,17 @@ function showQuote(depart=false) {
     const msg=buildDraft(depart);
     if(!msg||msg.length>1000)return fail();
     number=cfg.whatsappNumber;
-    prepared='https://wa.me/'+number+'?text='+encodeURIComponent(msg);
+    prepared='https://wa.me/'+number+'?text='+encodeURIComponent(msg).replaceAll("'","%27");
     $('message').textContent=msg;link.href=prepared;
+    if(!depart)meter.prepare(link,msg.split('\n',1)[0].match(/\(([A-Z0-9-]+)\)\.$/)?.[1]||'');
     req.hidden=true;draft.hidden=false;drawer.scrollTop=0;
     draft.querySelector('h3').focus({preventScroll:true});
   };
   function check(e){
     if(!consent.checked||!approved||approved!==snapshot()||!prepared||link.href!==prepared||cfg.whatsappNumber!==number||draft.hidden){
-      e.preventDefault();fail();
+      e.preventDefault();fail();return;
     }
+    if(!depart)meter.click(e,link);
   }
   for(const ev of ['click','auxclick','contextmenu'])link.addEventListener(ev,check);
   $('edit').onclick=()=>{clear();drawer.scrollTop=0;req.querySelector('select,input').focus({preventScroll:true})};
@@ -444,6 +533,7 @@ function boot(){
   });
   draw();
   document.body.classList.add('ready');
+  meter.ready();
   const hash=location.hash.slice(1);
   if(hash && $(hash))$(hash).scrollIntoView({block:'start'});
 }
